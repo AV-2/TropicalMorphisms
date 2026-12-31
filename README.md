@@ -4,7 +4,7 @@ Programs used for the computations in Section 6 of
 
 > Alejandro Vargas, *Catalan-many tropical morphisms to trees; Part II: A space and a count*, [arXiv:2609.09109](https://arxiv.org/abs/2609.09109).
 
-**The code will be added here.** At the moment this repository holds only this description and the licence.
+How to run the programs: see [REPRODUCE.md](REPRODUCE.md).
 
 ## What the programs compute
 
@@ -24,7 +24,7 @@ Section 6 proves that this happens only if the list is complete. All graphs of g
 
 ## How the programs were written, and how far to trust them
 
-- They were written by AI agents (Claude, by Anthropic), directed by the author, from the definitions in Part I
+- They were written by AI agents (Claude), directed by the author, from the definitions in Part I
   ([arXiv:1909.12924](https://arxiv.org/abs/1909.12924)) and Part II: first in Python, then in Julia and, for most of the computation in genus 8, in Rust.
   See the AI Declaration in the paper.
 - An earlier prototype by the author, in Perl, is at [AV-2/Tropical](https://github.com/AV-2/Tropical) (`GlueingDatum.pm`).
@@ -34,7 +34,7 @@ Section 6 proves that this happens only if the list is complete. All graphs of g
 
 ## Data
 
-The lists for genus 8 take 293 GB, too much for this repository. The lists for genus 4, 6 and 8 will be published on Zenodo and linked from here.
+The lists are too large for this repository. Those for genus 4, 6 and 8 will be published on Zenodo and linked from here.
 
 ## Licence
 

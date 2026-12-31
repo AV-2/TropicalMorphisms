@@ -1,0 +1,13 @@
+[package]
+name = "nauty"
+version = "0.1.0"
+edition = "2021"
+rust-version.workspace = true
+description = "nauty 2.8.9 (vendored, built for the local CPU): densenauty, sparsenauty and Traces"
+license = "Apache-2.0"
+links = "nautytm"
+
+[dependencies]
+
+[build-dependencies]
+cc = "1.2"

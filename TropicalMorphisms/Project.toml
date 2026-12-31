@@ -1,0 +1,32 @@
+name = "TropicalMorphisms"
+uuid = "cc3a228d-6a0d-4374-b9f0-733df5b9a682"
+version = "0.1.0"
+authors = ["Alejandro Vargas <alejandro@vargas.page>"]
+
+[deps]
+DBInterface = "a10d1c49-ce27-4219-8d33-6db1a4562965"
+Dates = "ade2ca70-3891-5945-98fb-dc099432e06a"
+JSON3 = "0f8b85d8-7281-11e9-16c2-39a750bddbf1"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+Mmap = "a63ad114-7e13-5084-954f-fe012c677804"
+NautyGraphs = "7509a0a4-015a-4167-b44b-0799a1a2605e"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+SHA = "ea8e919c-243c-51af-8825-aaa63cd721ce"
+SQLite = "0aa819cd-b072-5ff4-a722-6bc24af294d9"
+Serialization = "9e88b42a-f829-5b0c-bbe9-9e923198166b"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+nauty_jll = "55c6dc9b-343a-50ca-8ff2-b71adb3733d5"
+
+[compat]
+DBInterface = "2.7.0"
+Dates = "1.11.0"
+JSON3 = "1.14.3"
+LinearAlgebra = "1.13.0"
+Mmap = "1.11.0"
+NautyGraphs = "0.7.3"
+Random = "1.11.0"
+SHA = "1.0.0"
+SQLite = "1.9.0"
+Serialization = "1.11.0"
+Test = "1.11.0"
+nauty_jll = "2.8.10"

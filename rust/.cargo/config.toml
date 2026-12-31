@@ -1,0 +1,3 @@
+# Everything is compiled for the machine that runs it (nauty too: see nauty/build.rs).
+[build]
+rustflags = ["-C", "target-cpu=native"]

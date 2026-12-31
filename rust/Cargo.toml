@@ -1,0 +1,12 @@
+[workspace]
+resolver = "2"
+members = ["nauty", "tm"]
+
+[workspace.package]
+rust-version = "1.85"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+debug = 1          # symbols for perf
